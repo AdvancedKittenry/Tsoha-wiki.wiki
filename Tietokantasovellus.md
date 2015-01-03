@@ -9,3 +9,5 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 **Kurssi alkaa pakollisella aloitusluennolla ma 12.1. klo 16-18 luokassa D122.**
 
 ## Paja-ajat
+
+## Kurssimateriaalit
