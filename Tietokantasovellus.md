@@ -8,10 +8,19 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 **Kurssi alkaa pakollisella aloitusluennolla ma 12.1. klo 16-18 luokassa D122.**
 
-## Aikataulu
+## Viikottaiset palautukset
+
+* **Viikko 1** 18.1 klo 23:00
+* **Viikko 2** 25.1 klo 23:00
+* **Viikko 3** 1.2 klo 23:00
+* **Viikko 4** 8.2 klo 23:00
+* **Viikko 5** 15.2 klo 23:00
+* **Loppudemot** tulossa!
+* **Lopullinen palautus** 1.3 klo 23:00
+
 
 ## Paja-ajat
 
-Tulossa
+tulossa!
 
 ## Kurssimateriaalit
