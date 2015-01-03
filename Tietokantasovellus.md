@@ -7,3 +7,5 @@ Harjoitustyön ohjausta varten opiskelijan pitää ilmoittautua ohjausryhmään.
 Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. Kurssin keskeyttänyt opiskelija joutuu myöhemmin hakemaan suoritusmahdollisuutta ilmoittautumalla keskeyttäjien jonoon.
 
 **Kurssi alkaa pakollisella aloitusluennolla ma 12.1. klo 16-18 luokassa D122.**
+
+## Paja-ajat
