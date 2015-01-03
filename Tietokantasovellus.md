@@ -24,3 +24,5 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 tulossa!
 
 ## Kurssimateriaalit
+
+tulossa!
