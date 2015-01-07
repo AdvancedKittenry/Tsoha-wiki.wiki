@@ -29,3 +29,4 @@ Suunnittele käyttöliittymäsi ja toteuta staattiset HTML-sivut ainakin seuraav
 * Listaussivut
 * Muokkaus ja tietonäkymät
 
+Lisää ohjaajalle linkit toteuttamiisi sivuihin reposi README.md-tiedostoon.
