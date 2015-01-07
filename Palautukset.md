@@ -38,8 +38,8 @@ Lisää ohjaajalle linkit toteuttamiisi sivuihin reposi README.md-tiedostoon.
 
 ## Palautus 3
 
-### Mallin toteuttaminen (2p)
+### Mallin toteuttaminen (1,5p)
 * Yhtä sovelluksen tietokohdetta kuvaava malli, jossa on listaus-, haku- ja lisäystoiminnot
 
-### Kontrolleri käyttämään mallia (1p)
+### Kontrolleri käyttämään mallia (1,5p)
  
