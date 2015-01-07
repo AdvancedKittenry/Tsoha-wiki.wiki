@@ -8,6 +8,8 @@ Harjoitustyön ohjausta varten opiskelijan pitää ilmoittautua ohjausryhmään.
 
 Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. Kurssin keskeyttänyt opiskelija joutuu myöhemmin hakemaan suoritusmahdollisuutta ilmoittautumalla keskeyttäjien jonoon.
 
+Kurssi päättyy pakolliseen <a href="advancedkittenry.github.io/aikataulu/demo.html">demotilaisuuteen</a>, jossa jokainen esittelee projektinsa muille.
+
 **Kurssi alkaa pakollisella aloitusluennolla ma 12.1. klo 16-18 luokassa D122.**
 
 ## Palautukset
@@ -33,7 +35,7 @@ Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskel
 | :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 3** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
-| :sleeping: | ohjaus 16-17 | :sleeping: | <a href="https://github.com/AdvancedKittenry/Tsoha-wiki/wiki/Demotilaisuus">demo</a> | :sleeping: | :sleeping: | :sleeping: |
+| :sleeping: | ohjaus 16-17 | :sleeping: | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> | :sleeping: | :sleeping: | :sleeping: |
 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> |
 
 Ohjaus tapahtuu luokassa BK107 ja palautusten deadline on joka viikon sunnuntaina klo 23.
