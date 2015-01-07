@@ -10,8 +10,6 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 ## Aikataulu
 
-## Ensimmäisellä viikolla hoidettavaa
-
 | Ma | Ti | Ke | To | Pe | La | Su |
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
 | **aloitusluento** 16-18 | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 1** :exclamation: |
@@ -20,6 +18,8 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 | :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 16-17 | koodikatselmointi | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | demo | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
+
+### Hoida nämä ensimmäisellä viikkolla
 
 ## Ohjaus
 
