@@ -46,4 +46,6 @@ Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin
 
 Kurssilla ohjaajanasi toimii Kalle Ilves (kalle.ilves(at)helsinki.fi). Voit ottaa minuun yhteyttä mistä tahansa kurssiin liittyvistä asioista.
 
-# :point_right: <a href="#">Kurssimateriaali</a>
+# Kurssimateriaalit
+
+** :point_right: <a href="#">PHP-materiaali</a> **
