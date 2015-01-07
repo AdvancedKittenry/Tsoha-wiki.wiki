@@ -12,7 +12,7 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 |               | Ma | Ti | Ke | To | Pe | La | Su |
 | ------------- | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
-| Viikko 1 (12-18.1) | aloitusluento klo 16-18 (D122) | Ohjaus klo 16-17 (BK107) |             |         | Ohjaus klo 15-16 (BK107) |          | Palautus 1 klo 23 |
+| Viikko 1 (12-18.1) | aloitusluento klo 16-18 (D122) | Ohjaus klo 16-17 (BK107) |             |         | Ohjaus klo 15-16 (BK107) |          | 1. Palautus klo 23 |
 
 
 ## Kurssimateriaalit
