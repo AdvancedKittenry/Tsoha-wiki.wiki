@@ -8,7 +8,17 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 **Kurssi alkaa pakollisella aloitusluennolla ma 12.1. klo 16-18 luokassa D122.**
 
-## Aikataulu
+## Palautukset
+
+Kurssilla on käytössä viikkoaikataulu ja viikottaiset palautukset. Viikottaisten palautusten deadline on aina kunkin viikon sunnuntaina klo 23:00. Määräajassa tapahtunut palautus tuottaa 3 pistettä., myöhästyneestä palautuksesta ei saa pisteitä ilman hyvää syytä. Jos palautus lykkäytyy, ota yhteyttä ohjaajaan. 
+
+Ensimmäisellä viikolla palautukset suoritetaan rekisteröitymällä Labtool-sivustolle ja seuraavina viikkoina git-versionhallinnan ja GitHubin kautta.
+
+**<a href="http://tsoha-labtool.herokuapp.com/register">Rekisteröidy Labtool-sivustolle</a>**
+
+Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan erillisille työn esittelysivulle (oman GitHub-repon README.md-tiedosto on hyvä esittelysivu), joka myös syötetään Labtoolin testiosoitteeksi. Muista pitää esittelysivusi ajan tasalla. Sen päivittämättä jättämisestä voi menettää pisteitä.
+
+# Aikataulu
 
 | Ma | Ti | Ke | To | Pe | La | Su |
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
@@ -19,27 +29,17 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 | :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | <a href="https://github.com/AdvancedKittenry/Tsoha-wiki/wiki/Demotilaisuus">demo</a> | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
 
-### Ajankohtaista
+## Ajankohtaista
 
-### Palautukset
-
-Kurssilla on käytössä viikkoaikataulu ja viikottaiset palautukset. Viikottaisten palautusten deadline on aina kunkin viikon sunnuntaina klo 23:00. Määräajassa tapahtunut palautus tuottaa 3 pistettä., myöhästyneestä palautuksesta ei saa pisteitä ilman hyvää syytä. Jos palautus lykkäytyy, ota yhteyttä ohjaajaan. 
-
-Ensimmäisellä viikolla palautukset suoritetaan rekisteröitymällä Labtool-sivustolle ja seuraavina viikkoina git-versionhallinnan ja GitHubin kautta.
-
-**<a href="http://tsoha-labtool.herokuapp.com/register">Rekisteröidy Labtool-sivustolle</a>**
-
-Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan erillisille työn esittelysivulle (oman GitHub-repon README.md-tiedosto on hyvä esittelysivu), joka myös syötetään Labtoolin testiosoitteeksi. Muista pitää esittelysivusi ajan tasalla. Sen päivittämättä jättämisestä voi menettää pisteitä.
-
-## Ohjaus
+# Ohjaus
 
 Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin klo 15-16. 
 
-### Ohjaaja
+## Ohjaaja
 
 Kurssilla ohjaajanasi toimii Kalle Ilves (kalle.ilves(at)helsinki.fi). Voit ottaa minuun yhteyttä mistä tahansa kurssiin liittyvistä asioista.
 
-## Kurssimateriaalit
+# Kurssimateriaalit
 
 * <a href="http://kalleilv.users.cs.helsinki.fi/tsoha-materiaali">PHP-materiaali</a>
 * <a href="http://advancedkittenry.github.io/koodaaminen/java/index.html">Java-materiaali</a>
