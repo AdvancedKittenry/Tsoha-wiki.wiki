@@ -20,7 +20,7 @@ Ensimmäisellä viikolla palautukset suoritetaan rekisteröitymällä Labtool-si
 
 Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan erillisille työn esittelysivulle (oman GitHub-repon README.md-tiedosto on hyvä esittelysivu), joka myös syötetään Labtoolin testiosoitteeksi. Muista pitää esittelysivusi ajan tasalla. Sen päivittämättä jättämisestä voi menettää pisteitä.
 
-# Aikataulu
+# Viikkoaikataulu
 
 | Ma | Ti | Ke | To | Pe | La | Su |
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
