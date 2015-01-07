@@ -1,1 +1,28 @@
-Welcome to the Tsoha-wiki wiki!
+Tietokantasovellus on tietojenkäsittelytieteen aineopintojen harjoitustyökurssi, jossa harjoitellaan tietokantaohjelmointia käytännössä ja opitaan samalla web-sovellusohjelmoinnin perusteet.
+
+Kurssin tarkoituksena on tuottaa toimiva, käytettävä, siististi koodattu ja hyvällä arkkitehtuurilla rakennettu web-sovellus, joka käyttää hyväkseen työssä suunniteltua tietokantaa.
+
+Harjoitustyön ohjausta varten opiskelijan pitää ilmoittautua ohjausryhmään. Ohjausryhmille on ilmoitettu ajat, jotka antavat suuntaviivoja siitä milloin (paja)ohjausta on saatavissa. Ohjaus on kuitenkin henkilökohtaista joko pajaohjausta tai henkilökohtaisessa erikseen sovitussa ohjauspalaverissa tapahtuvaa.  Erikseen sovitu ajat voivat olla ilmoitettujen ryhmäaikojen ulkopuolella.
+
+Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. Kurssin keskeyttänyt opiskelija joutuu myöhemmin hakemaan suoritusmahdollisuutta ilmoittautumalla keskeyttäjien jonoon.
+
+**Kurssi alkaa pakollisella aloitusluennolla ma 12.1. klo 16-18 luokassa D122.**
+
+## Aikataulu
+
+| Ma | Ti | Ke | To | Pe | La | Su |
+| --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
+| **aloitusluento** 16-18 | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 1** :exclamation: |
+| :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 2** :exclamation: |
+| :sleeping: | ohjaus 16-17 | koodikatselmointi | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 3** :exclamation: |
+| :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 4** :exclamation: |
+| :sleeping: | ohjaus 16-17 | koodikatselmointi | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
+
+## Ohjaus
+
+Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin klo 15-16. 
+
+## Kurssimateriaalit
+
+* <a href="http://kalleilv.users.cs.helsinki.fi/tsoha-materiaali">PHP-materiaali</a>
+* <a href="http://advancedkittenry.github.io/koodaaminen/java/index.html">Java-materiaali</a>
