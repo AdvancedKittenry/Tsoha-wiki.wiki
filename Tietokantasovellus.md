@@ -8,8 +8,6 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 **Kurssi alkaa pakollisella aloitusluennolla ma 12.1. klo 16-18 luokassa D122.**
 
-## Ajankohtaista
-
 ## Aikataulu
 
 | Ma | Ti | Ke | To | Pe | La | Su |
@@ -20,6 +18,8 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 | :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html#ohjeet">koodikatselmointi</a> | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | <a href="https://github.com/AdvancedKittenry/Tsoha-wiki/wiki/Demotilaisuus">demo</a> | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
+
+### Ajankohtaista
 
 ### Palautukset
 
