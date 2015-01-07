@@ -9,8 +9,7 @@
 
 ### Perusasioiden dokumentointi (1p)
 
-* Johdanto
-* Käyttötapaukset
+* Dokumentaatioon johdanto j käyttötapaukset
 
 ### Ympäristöjen pystytys (1p)
 
@@ -21,12 +20,18 @@
 
 ## Palautus 2 (25.1. klo 23)
 
-### Sovelluksen käyttöliittymän suunnittelu
+### Sovelluksen käyttöliittymän suunnittelu (1,5p)
 
 Suunnittele käyttöliittymäsi ja toteuta staattiset HTML-sivut ainakin seuraavista sivuista:
+
 * Sivujen runko ja navigaatio
 * Etusivu
 * Listaussivut
 * Muokkaus ja tietonäkymät
 
 Lisää ohjaajalle linkit toteuttamiisi sivuihin reposi README.md-tiedostoon.
+
+### Tietokannan käyttöönotto ja dokumentointi (1,5p)
+
+* Dokumentaatioon järjestelmän tietosisältö osio ja relaatiotietokantakaavio
+* Tietokantataulujen pystyttäminen j tietokantautulujen luontiin ja poistoon sekä testidatan lisäämiseen käytetyt .sql-tiedostot. 
