@@ -16,7 +16,7 @@ Kurssilla on käytössä viikkoaikataulu ja viikottaiset palautukset. Viikottais
 
 Ensimmäisellä viikolla palautukset suoritetaan rekisteröitymällä Labtool-sivustolle ja seuraavina viikkoina git-versionhallinnan ja GitHubin kautta.
 
-**<a href="http://tsoha-labtool.herokuapp.com/register">Rekisteröidy Labtool-sivustolle</a>**
+:point_right: **<a href="http://tsoha-labtool.herokuapp.com/register">Rekisteröidy Labtool-sivustolle</a>**
 
 Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan erillisille työn esittelysivulle (oman GitHub-repon README.md-tiedosto on hyvä esittelysivu), joka myös syötetään Labtoolin testiosoitteeksi. Muista pitää esittelysivusi ajan tasalla. Sen päivittämättä jättämisestä voi menettää pisteitä.
 
