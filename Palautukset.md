@@ -8,3 +8,6 @@
 * Perusasioiden dokumentointi (1p)
  * Johdanto
  * Käyttötapaukset
+* Ympäristöjen pystytys (1p)
+ * Pystytetään käytetyn ohjelmointikielen tuki
+ * Otetaan käyttöön tietokantapalvelin
