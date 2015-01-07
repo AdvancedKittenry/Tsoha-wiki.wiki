@@ -14,8 +14,6 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 Kurssilla on käytössä viikkoaikataulu ja viikottaiset palautukset. Viikottaisten palautusten deadline on aina kunkin viikon sunnuntaina klo 23:00. Määräajassa tapahtunut palautus tuottaa 3 pistettä., myöhästyneestä palautuksesta ei saa pisteitä ilman hyvää syytä. Jos palautus lykkäytyy, ota yhteyttä ohjaajaan. 
 
-:point_right: **<a href="http://tsoha-labtool.herokuapp.com/register">Tutustu palautusten vaatimuksiin</a>**
-
 Ensimmäisellä viikolla palautukset suoritetaan rekisteröitymällä Labtool-sivustolle ja seuraavina viikkoina git-versionhallinnan ja GitHubin kautta.
 
 :point_right: **<a href="http://tsoha-labtool.herokuapp.com/register">Rekisteröidy Labtool-sivustolle</a>**
