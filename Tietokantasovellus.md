@@ -13,9 +13,10 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 | Ma | Ti | Ke | To | Pe | La | Su |
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
 | **aloitusluento** 16-18 | ohjaus 16-17 | :zzz: | :zzz: | ohjaus 15-16 | :zzz: | **palautus 1** :exclamation: |
-| :zzz: | ohjaus 16-17 | :zzz: | :zzz: | ohjaus 15-16 | :zzz: | **palautus 2** :exclamation:  |
-|  | ohjaus 16-17 | koodikatselmointi | :zzz: | ohjaus 15-16 | :zzz: | **palautus 2** :exclamation:  |
-
+| :zzz: | ohjaus 16-17 | :zzz: | :zzz: | ohjaus 15-16 | :zzz: | **palautus 2** :exclamation: |
+| :zzz: | ohjaus 16-17 | koodikatselmointi | :zzz: | ohjaus 15-16 | :zzz: | **palautus 3** :exclamation: |
+| :zzz: | ohjaus 16-17 | :zzz: | :zzz: | ohjaus 15-16 | :zzz: | **palautus 4** :exclamation: |
+| :zzz: | ohjaus 16-17 | koodikatselmointi | :zzz: | ohjaus 15-16 | :zzz: | **palautus 5** :exclamation: |
 
 ## Kurssimateriaalit
 
