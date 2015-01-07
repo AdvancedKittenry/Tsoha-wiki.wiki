@@ -18,6 +18,10 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 | :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 16-17 | koodikatselmointi | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
 
+## Ohjaus
+
+Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin klo 15-16. 
+
 ## Kurssimateriaalit
 
 tulossa!
