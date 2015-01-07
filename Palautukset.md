@@ -17,6 +17,8 @@
 * Pystytetään käytetyn ohjelmointikielen tuki
 * Otetaan käyttöön tietokantapalvelin
 
+### Rekisteröityminen Labtooliin (pakollinen!)
+
 ## Palautus 2 (25.1. klo 23)
 
 ### Sovelluksen käyttöliittymän suunnittelu
