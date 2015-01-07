@@ -24,4 +24,5 @@ Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin
 
 ## Kurssimateriaalit
 
-* <a href="http://kalleilv.users.cs.helsinki.fi/tsoha-materiaali/viikko1">PHP-materiaali</a>
+* <a href="http://kalleilv.users.cs.helsinki.fi/tsoha-materiaali">PHP-materiaali</a>
+* <a href="http://advancedkittenry.github.io/koodaaminen/java/index.html">Java-materiaali</a>
