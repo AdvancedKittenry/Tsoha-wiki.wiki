@@ -31,7 +31,7 @@ Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan 
 | :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | <a href="https://github.com/AdvancedKittenry/Tsoha-wiki/wiki/Demotilaisuus">demo</a> | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
 
-Ohjaus tapahtuu luokassa BK107 ja palautusten deadline on joka viikon sunnuntaina klo 23. Koodikatselmoinnit jaetaan perjantaisin ja niiden deadlinet ovat keskiviikkoisin.
+Ohjaus tapahtuu luokassa BK107 ja palautusten deadline on joka viikon sunnuntaina klo 23.
 
 ## Ajankohtaista
 
