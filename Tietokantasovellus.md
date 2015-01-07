@@ -10,15 +10,7 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 ## Aikataulu
 
-||Ma|Ti|Ke|To|Pe|La|Su|
-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|viikko 1||||||||||||||
-|viikko 2||||||||||||||
-|viikko 3||||||||||||||
-|viikko 4||||||||||||||
-|viikko 5||||||||||||||
-|viikko 6||||||||||||||
-|viikko 7||||||||||||||
+
 
 ## Kurssimateriaalit
 
