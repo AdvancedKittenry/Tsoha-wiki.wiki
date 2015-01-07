@@ -10,8 +10,6 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 ## Aikataulu
 
-**Muista rekisteröityä <a href="http://tsoha-labtool.herokuapp.com/">labtooliin</a> heti ensimmäisellä viikolla!**
-
 | Ma | Ti | Ke | To | Pe | La | Su |
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
 | **aloitusluento** 16-18 | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 1** :exclamation: |
@@ -20,6 +18,16 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 | :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 16-17 | koodikatselmointi | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | demo | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
+
+### Palautukset
+
+Kurssilla on käytössä viikkoaikataulu ja viikottaiset palautukset. Viikottaisten palautusten deadline on aina kunkin viikon sunnuntaina klo 23:00. Määräajassa tapahtunut palautus tuottaa 3 pistettä. Myöhästymisestä palautukset ei saa pisteitä. 
+
+Ensimmäisellä viikolla palautukset suoritetaan rekisteröitymällä Labtool-sivustolle ja seuraavina viikkoina git-versionhallinnan ja GitHubin kautta.
+
+**<a href="http://tsoha-labtool.herokuapp.com/register">Rekisteröidy Labtool-sivustolle</a>**
+
+Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan erillisille työn esittelysivulle (oman GitHub-repon README.md-tiedosto on hyvä esittelysivu), joka myös syötetään Labtoolin testiosoitteeksi. Muista pitää esittelysivusi ajan tasalla. Sen päivittämättä jättämisestä voi menettää pisteitä.
 
 ## Ohjaus
 
