@@ -46,4 +46,4 @@ Kurssilla ohjaajanasi toimii Kalle Ilves (kalle.ilves(at)helsinki.fi). Voit otta
 # Kurssimateriaalit
 
 * <a href="http://kalleilv.users.cs.helsinki.fi/tsoha-materiaali">PHP-materiaali</a>
-* <a href="http://advancedkittenry.github.io/koodaaminen/java/index.html">Java-materiaali</a> (älä katso kurssin aikataulua ja palautusten vaatimuksia tästä materiaalista!)
+* <a href="http://advancedkittenry.github.io/koodaaminen/java/index.html">Java-materiaali</a>
