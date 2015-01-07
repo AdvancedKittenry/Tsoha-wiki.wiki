@@ -10,10 +10,10 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 ## Aikataulu
 
-|               | Ma | Ti | Ke | To | Pe | La | Su |
-| ------------- | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
-| viikko 1 (12-18.1) | **aloitusluento** klo 16-18 | ohjaus klo 16-17 | :zzz: | :zzz: | ohjaus klo 15-16 | :zzz: | :exclamation: **palautus 1** |
-| viikko 2 (12-18.1) | :zzz: | Ohjaus klo 16-17 | :zzz: | :zzz: | ohjaus klo 15-16 | :zzz: | :exclamation: **palautus 2** |
+| Ma | Ti | Ke | To | Pe | La | Su |
+| --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
+| **aloitusluento** klo 16-18 | ohjaus klo 16-17 | :zzz: | :zzz: | ohjaus klo 15-16 | :zzz: | :exclamation: **palautus 1** |
+| :zzz: | Ohjaus klo 16-17 | :zzz: | :zzz: | ohjaus klo 15-16 | :zzz: | :exclamation: **palautus 2** |
 
 
 ## Kurssimateriaalit
