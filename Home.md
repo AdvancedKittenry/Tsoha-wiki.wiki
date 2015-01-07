@@ -20,6 +20,10 @@ Ensimmäisellä viikolla palautukset suoritetaan rekisteröitymällä Labtool-si
 
 Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan erillisille työn esittelysivulle (oman GitHub-repon README.md-tiedosto on hyvä esittelysivu), joka myös syötetään Labtoolin testiosoitteeksi. Muista pitää esittelysivusi ajan tasalla. Sen päivittämättä jättämisestä voi menettää pisteitä.
 
+## Koodikatselmoinnit
+
+Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskelijat lukevat toistensa koodia ja antavat siitä rakentavaa palautetta. Koodikatselmointeja on yhteensä kaksi, viikolla 3 ja viikolla 3, joista molemmista voi saada kaksi lisäpistettä. Lue lisää koodikatselmoinneista <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">täältä</a>.
+
 # Viikkoaikataulu
 
 | Ma | Ti | Ke | To | Pe | La | Su |
