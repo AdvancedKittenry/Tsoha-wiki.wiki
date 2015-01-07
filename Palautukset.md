@@ -35,3 +35,11 @@ Lisää ohjaajalle linkit toteuttamiisi sivuihin reposi README.md-tiedostoon.
 
 * Dokumentaatioon järjestelmän tietosisältö osio ja relaatiotietokantakaavio
 * Tietokantataulujen pystyttäminen ja tietokantautulujen luontiin ja poistoon sekä testidatan lisäämiseen käytetyt .sql-tiedostot. 
+
+## Palautus 3
+
+### Mallin toteuttaminen (2p)
+* Yhtä sovelluksen tietokohdetta kuvaava malli, jossa on listaus-, haku- ja lisäystoiminnot
+
+### Kontrolleri käyttämään mallia (1p)
+ 
