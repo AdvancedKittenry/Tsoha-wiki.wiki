@@ -22,6 +22,10 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin klo 15-16. 
 
+### Ohjaaja
+
+Kurssilla ohjaajanasi toimii Kalle Ilves (kalle.ilves(at)helsinki.fi). Voit ottaa minuun yhteyttä mistä tahansa kurssiin liittyvistä asioista.
+
 ## Kurssimateriaalit
 
 * <a href="http://kalleilv.users.cs.helsinki.fi/tsoha-materiaali">PHP-materiaali</a>
