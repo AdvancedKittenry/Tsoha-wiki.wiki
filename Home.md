@@ -49,5 +49,7 @@ Kurssilla ohjaajanasi toimii Kalle Ilves (kalle.ilves(at)helsinki.fi). Voit otta
 # Kurssimateriaalit
 
 :point_right: **<a href="#">PHP-materiaali</a>**
-
 Tämän materiaalin avulla opit tekemään moderneja web-sovelluksia PHP-ohjelmointiekielellä käyttäen sen tärkeimpiä kirjastoja.
+
+:point_right: **<a href="http://advancedkittenry.github.io/koodaaminen/java/rakenne.html">Java-materiaali</a>**
+Tämän materiaalin avulla opit tekemään web-sovelluksia Javalla.
