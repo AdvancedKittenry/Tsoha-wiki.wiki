@@ -29,8 +29,8 @@ Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan 
 | :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 3** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
-| :sleeping: | ohjaus 16-17 | :sleeping: | <a href="https://github.com/AdvancedKittenry/Tsoha-wiki/wiki/Demotilaisuus">demo</a> | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
-| :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: |
+| :sleeping: | ohjaus 16-17 | :sleeping: | <a href="https://github.com/AdvancedKittenry/Tsoha-wiki/wiki/Demotilaisuus">demo</a> | ohjaus 15-16 | :sleeping: | :sleeping: |
+| :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> |
 
 Ohjaus tapahtuu luokassa BK107 ja palautusten deadline on joka viikon sunnuntaina klo 23.
 
