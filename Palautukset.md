@@ -4,11 +4,16 @@
 * Työaiheen valinta
 * Käytettävän ohjelmointiekielen valinta
 * Käytettävän tietokannan valinta
+
 ### Versionhallinnan pystytys (0,5p)
+
 ### Perusasioiden dokumentointi (1p)
+
 * Johdanto
 * Käyttötapaukset
+
 ### Ympäristöjen pystytys (1p)
+
 * Pystytetään käytetyn ohjelmointikielen tuki
 * Otetaan käyttöön tietokantapalvelin
 
