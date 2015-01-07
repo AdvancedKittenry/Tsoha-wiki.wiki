@@ -22,7 +22,7 @@ Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan 
 
 ## Koodikatselmoinnit
 
-Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskelijat lukevat toistensa koodia ja antavat siitä rakentavaa palautetta. Koodikatselmointeja on yhteensä kaksi, viikolla 3 ja viikolla 3, joista molemmista voi saada kaksi lisäpistettä. Lue lisää koodikatselmoinneista <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">täältä</a>.
+Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskelijat lukevat toistensa koodia ja antavat siitä rakentavaa palautetta. Koodikatselmointeja on yhteensä kaksi, viikolla 3 ja viikolla 5, joista molemmista voi saada kaksi lisäpistettä. Lue lisää koodikatselmoinneista <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">täältä</a>.
 
 # Viikkoaikataulu
 
