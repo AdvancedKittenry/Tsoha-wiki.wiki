@@ -21,7 +21,7 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 ### Palautukset
 
-Kurssilla on käytössä viikkoaikataulu ja viikottaiset palautukset. Viikottaisten palautusten deadline on aina kunkin viikon sunnuntaina klo 23:00. Määräajassa tapahtunut palautus tuottaa 3 pistettä. Myöhästymisestä palautukset ei saa pisteitä. 
+Kurssilla on käytössä viikkoaikataulu ja viikottaiset palautukset. Viikottaisten palautusten deadline on aina kunkin viikon sunnuntaina klo 23:00. Määräajassa tapahtunut palautus tuottaa 3 pistettä., myöhästyneestä palautuksesta ei saa pisteitä ilman hyvää syytä. Jos palautus lykkäytyy, ota yhteyttä ohjaajaan. 
 
 Ensimmäisellä viikolla palautukset suoritetaan rekisteröitymällä Labtool-sivustolle ja seuraavina viikkoina git-versionhallinnan ja GitHubin kautta.
 
