@@ -38,7 +38,7 @@ Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskel
 | :sleeping: | ohjaus 16-17 | :sleeping: | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> | :sleeping: | :sleeping: | :sleeping: |
 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> |
 
-Ohjaus tapahtuu luokassa BK107 ja palautusten deadline on joka viikon sunnuntaina klo 23.
+Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23.
 
 ## Ajankohtaista
 
