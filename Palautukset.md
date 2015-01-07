@@ -4,3 +4,4 @@
  * Työaiheen valinta
  * Käytettävän ohjelmointiekielen valinta
  * Käytettävän tietokannan valinta
+* Versionhallinnan pystytys (0,5p)
