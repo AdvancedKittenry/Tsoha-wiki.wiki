@@ -10,6 +10,9 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 ## Aikataulu
 
+|               | Maanantai | Tiistai | Keskiviikko | Torstai | Perjantai | Lauantai | Sunnuntai |
+| ------------- | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
+| Viikko 1 (12-18.1) |           |         |             |         |           |          |           |
 
 
 ## Kurssimateriaalit
