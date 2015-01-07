@@ -17,6 +17,7 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 | :sleeping: | ohjaus 16-17 | koodikatselmointi | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 3** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 16-17 | koodikatselmointi | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
+| :sleeping: | ohjaus 16-17 | :sleeping: | demotilaisuus | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
 
 ## Ohjaus
 
