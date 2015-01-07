@@ -46,7 +46,4 @@ Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin
 
 Kurssilla ohjaajanasi toimii Kalle Ilves (kalle.ilves(at)helsinki.fi). Voit ottaa minuun yhteyttä mistä tahansa kurssiin liittyvistä asioista.
 
-# Kurssimateriaalit
-
-* <a href="http://kalleilv.users.cs.helsinki.fi/tsoha-materiaali">PHP-materiaali</a>
-* <a href="http://advancedkittenry.github.io/koodaaminen/java/index.html">Java-materiaali</a>
+# :point_right: <a href="#">Kurssimateriaali</a>
