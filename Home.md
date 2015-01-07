@@ -35,6 +35,8 @@ Ohjaus tapahtuu luokassa BK107 ja palautusten deadline on joka viikon sunnuntain
 
 ## Ajankohtaista
 
+* Aloitusluento pidetään ma 12.1. klo 16-18 luokassa D122.
+
 # Ohjaus
 
 Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin klo 15-16. 
