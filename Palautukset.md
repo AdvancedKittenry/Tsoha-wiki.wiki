@@ -34,4 +34,4 @@ Lisää ohjaajalle linkit toteuttamiisi sivuihin reposi README.md-tiedostoon.
 ### Tietokannan käyttöönotto ja dokumentointi (1,5p)
 
 * Dokumentaatioon järjestelmän tietosisältö osio ja relaatiotietokantakaavio
-* Tietokantataulujen pystyttäminen j tietokantautulujen luontiin ja poistoon sekä testidatan lisäämiseen käytetyt .sql-tiedostot. 
+* Tietokantataulujen pystyttäminen ja tietokantautulujen luontiin ja poistoon sekä testidatan lisäämiseen käytetyt .sql-tiedostot. 
