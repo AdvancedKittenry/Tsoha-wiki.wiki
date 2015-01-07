@@ -10,6 +10,8 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 ## Aikataulu
 
+**Muista rekisteröityä <a href="http://tsoha-labtool.herokuapp.com/">labtooliin</a> heti ensimmäisellä viikolla!**
+
 | Ma | Ti | Ke | To | Pe | La | Su |
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
 | **aloitusluento** 16-18 | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 1** :exclamation: |
