@@ -22,3 +22,10 @@
 ## Palautus 2 (25.1. klo 23)
 
 ### Sovelluksen käyttöliittymän suunnittelu
+
+Suunnittele käyttöliittymäsi ja toteuta staattiset HTML-sivut ainakin seuraavista sivuista:
+* Sivujen runko ja navigaatio
+* Etusivu
+* Listaussivut
+* Muokkaus ja tietonäkymät
+
