@@ -56,7 +56,7 @@ Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin
 
 ## IRC-kanva
 
-Kurssin irc-kanava on #tsoha2015. 
+Kurssin irc-kanava on #tsoha2015
 
 # Kurssimateriaalit
 
