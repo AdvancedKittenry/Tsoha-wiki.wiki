@@ -35,10 +35,10 @@ Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskel
 | :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 3** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 15-16 | :sleeping: | **palautus 5** :exclamation: |
-| :sleeping: | ohjaus 16-17 | :sleeping: | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> | :sleeping: | :sleeping: | :sleeping: |
+| :sleeping: | ohjaus 16-17 | :sleeping: | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> ??-?? | :sleeping: | :sleeping: | :sleeping: |
 | :sleeping: | :sleeping: | ohjaus 15-16 | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> |
 
-Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23.
+Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23. Demon ajankohtaa ei ole vielä päätetty.
 
 ## Ajankohtaista
 
@@ -50,7 +50,13 @@ Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin
 
 ## Ohjaaja
 
-Kurssilla ohjaajanasi toimii Kalle Ilves (kalle.ilves(at)helsinki.fi). Voit ottaa minuun yhteyttä mistä tahansa kurssiin liittyvistä asioista.
+* Kalle Ilves
+ * email: kalle.ilves@helsinki.fi
+ * irc: kaltsoon
+
+## IRC-kanva
+
+Kurssin irc-kanava on #tsoha2015. 
 
 # Kurssimateriaalit
 
