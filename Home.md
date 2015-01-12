@@ -46,7 +46,7 @@ Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka v
 
 # Ohjaus
 
-Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin klo 15-16. 
+Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin klo 14-16. 
 
 ## Ohjaaja
 
