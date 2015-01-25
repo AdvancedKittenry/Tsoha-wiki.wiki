@@ -32,7 +32,7 @@ Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskel
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
 | **aloitusluento** 16-18 | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 1** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 2** :exclamation: |
-| :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 3** :exclamation: |
+| :sleeping: | :sleeping:  | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> ohjaus 15-16 | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 3** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 5** :exclamation: |
 | :sleeping: | ohjaus 16-17 | :sleeping: | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> ??-?? | ohjaus 14-16 | :sleeping: | :sleeping: |
@@ -42,6 +42,7 @@ Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka v
 
 ## Ajankohtaista
 
+* Ohjaus tiistaina 27.1 klo 16-17 on siirretty keskiviikolle 28.1 klo 15-16 (luokassa BK107)  
 * Aloitusluento pidetään ma 12.1. klo 16-18 luokassa D122.
 
 # Ohjaus
