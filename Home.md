@@ -12,6 +12,14 @@ Kurssi päättyy pakolliseen <a href="http://advancedkittenry.github.io/aikataul
 
 **Kurssi alkaa pakollisella aloitusluennolla ma 12.1. klo 16-18 luokassa D122.**
 
+## Kurssimateriaalit
+
+:point_right: **<a href="http://kalleilv.users.cs.helsinki.fi/tsoha-materiaali/">PHP-materiaali.</a>** Tämän materiaalin avulla opit tekemään moderneja web-sovelluksia PHP-ohjelmointiekielellä käyttäen sen tärkeimpiä kirjastoja.
+
+:point_right: **<a href="http://advancedkittenry.github.io/koodaaminen/java/index.html">Java-materiaali.</a>** Tämän materiaalin avulla opit tekemään web-sovelluksia Javalla.
+
+Kiinnostaako muut toteutusalustat? Puhu ohjaajan kanssa, sopiiko suunnittelemasi toteutusvaihtoehto kurssin suorittamiseen. 
+
 ## Palautukset
 
 Kurssilla on käytössä viikkoaikataulu ja viikottaiset palautukset, joiden vaatimukset käyvät ilmi valitsemassasi kurssimateriaalissa. Viikottaisten palautusten deadline on aina kunkin viikon sunnuntaina klo 23:00. Määräajassa tapahtunut palautus tuottaa 3 pistettä., myöhästyneestä palautuksesta ei saa pisteitä ilman hyvää syytä. Jos palautus lykkäytyy, ota yhteyttä ohjaajaan. 
@@ -65,11 +73,3 @@ Kurssin ohjaukset pidetään luokassa BK107 tiistaisin klo 16-17 ja perjantaisin
 ## IRC-kanva
 
 Kurssin irc-kanava on #tsoha2015
-
-# Kurssimateriaalit
-
-:point_right: **<a href="http://kalleilv.users.cs.helsinki.fi/tsoha-materiaali/">PHP-materiaali.</a>** Tämän materiaalin avulla opit tekemään moderneja web-sovelluksia PHP-ohjelmointiekielellä käyttäen sen tärkeimpiä kirjastoja.
-
-:point_right: **<a href="http://advancedkittenry.github.io/koodaaminen/java/index.html">Java-materiaali.</a>** Tämän materiaalin avulla opit tekemään web-sovelluksia Javalla.
-
-Kiinnostaako muut toteutusalustat? Puhu ohjaajan kanssa, sopiiko suunnittelemasi toteutusvaihtoehto kurssin suorittamiseen. 
