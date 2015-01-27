@@ -26,6 +26,13 @@ Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan 
 
 Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskelijat lukevat toistensa koodia ja antavat siitä rakentavaa palautetta. Koodikatselmointeja on yhteensä kaksi, viikolla 3 ja viikolla 5, joista molemmista voi saada kaksi lisäpistettä. Lue lisää koodikatselmoinneista <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">täältä</a>.
 
+### Koodikatselmointien aikataulu
+
+* Viikolla 3 koodikatselmoinnin deadline on keskiviikkona 28.1 klo 23:00
+* Viikolla 5 koodikatselmoinnin deadline on keskiviikkona 11.2 klo 23:00
+
+Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnuntaina. 
+
 # Viikkoaikataulu
 
 | Ma | Ti | Ke | To | Pe | La | Su |
