@@ -68,7 +68,7 @@ Kurssin ohjaukset pidetään **luokassa BK107** tiistaisin klo 16-17 ja perjanta
 
 ## Ohjaaja
 
-* Kalle Ilves (tiistai klo 16-17 ja perjantai klo 14-16)
+* Kalle Ilves (tiistaisin klo 16-17 ja perjantaisin klo 14-16)
  * email: kalle.ilves@helsinki.fi
  * irc: kaltsoon
 
