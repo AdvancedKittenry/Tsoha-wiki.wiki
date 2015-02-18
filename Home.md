@@ -1,6 +1,6 @@
 ## Demotilaisuus, jossa jokainen esittelee harjoitustyönsä muille, pidetään keskiviikkona 18.2 klo 15-18 luokassa B120 ja se on kaikille pakollinen.
 
-Demotilaisuudessa oman sovelluksen ei tosin tarvitse olla vielä valmis, sillä lopullinen palautus on vasta sunnuntaina 29.2.
+Demotilaisuudessa oman sovelluksen ei tosin tarvitse olla vielä valmis, sillä lopullinen palautus on vasta sunnuntaina 1.3.
 
 # Tietokantasovellus
 
